@@ -1,0 +1,17 @@
+# Backups and temporary files
+*.bak
+*.tmp
+*~
+.*.swp
+
+# Python
+__pycache__/
+*.pyc
+
+# Editors
+.idea/
+.vscode/
+
+backups
+logs
+CONTEXT.md
